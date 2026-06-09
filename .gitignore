@@ -1,0 +1,11 @@
+# Large video files - not needed for cube page
+*.mp4
+
+# WorkBuddy workspace data
+.workbuddy/
+
+# Other pages not needed
+match3-game.html
+orbit-game.html
+sanfu_ninegrid.html
+tvc_15s_player.html
